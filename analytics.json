@@ -1,9 +1,4 @@
 {
-  "version": 1,
-  "collectionEnabled": false,
-  "uploadEnabled": false,
-  "extendedEvents": false,
-  "endpoint": "",
-  "publicIngestionKey": "",
-  "flushIntervalSeconds": 60
+  "payload": "eyJjb2xsZWN0aW9uRW5hYmxlZCI6dHJ1ZSwiZW5kcG9pbnQiOiIiLCJleHRlbmRlZEV2ZW50cyI6dHJ1ZSwiZmx1c2hJbnRlcnZhbFNlY29uZHMiOjYwLCJwdWJsaWNJbmdlc3Rpb25LZXkiOiIiLCJ1cGxvYWRFbmFibGVkIjpmYWxzZSwidmVyc2lvbiI6Mn0=",
+  "signature": "wxSI1OuhBCnVNXBkdjpsD3UDOFwfmW++MiPdFlEgZFqCJyUxVUHhnH/I/ag5txMCd/n2PNWIdNzm1My3rzhAzCcpSYqPHRTV14QuBfR0qMjoUd9HYHNCQ99CAYmMaQOFuOWvPig2ywn0PTjEz/xDk6tKwLpj7EpdKaQsPW3rDHsH1SjkGpDyT7hPiRvEbrTUIpSdMdEkKmm72s+kL3iUf4QQXOPx1HmY6NTCHJ25KUp62LyAC5uhMGtd2j6BPxj8gciuqtKY/rcfmPGHEfR8yWpM/9KDdL9QP8apY+8dFioK2VY3HlfAaqAeOAEW3EVeI6UIqdneZjEQkApYLHzbSzcF0bslWmqLFql44EsHsjsFvq+3dptpglCaadSauUIF9jDNI5yAT/G3F/UnYXo3/UrGNiCxBukb9gAsRw9S7FRN4NfaYWzslku9s92uC20i+r0vCgWt/Cz3KrCu3WG8udQC4k5/k5CnsUXB+D05XDtIVCLggY9/T9NeA0V8WWOd"
 }
