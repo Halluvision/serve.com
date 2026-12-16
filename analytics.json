@@ -1,8 +1,8 @@
 {
-  "version": 2,
-  "collectionEnabled": true,
+  "version": 1,
+  "collectionEnabled": false,
   "uploadEnabled": false,
-  "extendedEvents": true,
+  "extendedEvents": false,
   "endpoint": "",
   "publicIngestionKey": "",
   "flushIntervalSeconds": 60
