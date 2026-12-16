@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "collectionEnabled": false,
+  "uploadEnabled": false,
+  "extendedEvents": false,
+  "endpoint": "",
+  "publicIngestionKey": "",
+  "flushIntervalSeconds": 60
+}
